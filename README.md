@@ -30,3 +30,20 @@ JustMySocks 官网经常打不开，多半不是账号问题，而是入口域�
 - 套餐怎么选、优惠码与退款、付款续费：[老用户指南](https://jmsba.com/help/)
 - 优惠码 `JMS9272283`：公开的 5.2% 循环出账折扣（非独家码），结账时填入并点 Validate Code 生效，说明见 [套餐选择](https://jmsba.com/help/plans/)
 - 本站为非官方老用户指南，入口与价格以官网为准。
+
+## 备用发布页
+
+主站打不开时，下面任意一个都能看到同样的入口状态与测速：
+
+- jmsba.pages.dev
+- jmsba.netlify.app
+- jmsba.codeberg.page
+- jmsba.gitlab.io
+
+## 引用实时徽章
+
+把下面这行贴进你的仓库 README 或博客，就能显示 JustMySocks 入口实时可用数：
+
+```markdown
+[![JustMySocks 入口状态](https://status.jmsba.com/badge.svg)](https://jmsba.com/status/)
+```
